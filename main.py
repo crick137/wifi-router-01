@@ -10,9 +10,11 @@ LINE = (
 
 
 def main() -> None:
+    line = " ".join(LINE.split())
+    assert 1 <= len(line) <= 280, "entry must be 1-280 characters"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(LINE + "\n")
+        fh.write(line + "\n")
 
 
 if __name__ == "__main__":
